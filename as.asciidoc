@@ -1,0 +1,1 @@
+important no:assignee language:java type:issue matches issues not associated with an assignee, containing the word "important," and in Java repositories
